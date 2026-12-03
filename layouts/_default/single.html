@@ -224,9 +224,24 @@
   }
   .post-content pre code {
     background: transparent;
-    padding: 0;
+    /* Toha sets `pre > code { padding: 10px !important }` above 1024px. On an
+       inline <code> that padding indents only the first line, so cancel it. */
+    padding: 0 !important;
     color: var(--c-text);
     font-size: inherit;
+  }
+  /* A boxed note inside a post, e.g. a disclosure: <div class="callout">…</div> */
+  .post-content .callout {
+    background: var(--c-rose-tint);
+    border-left: 3px solid var(--c-rose);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 1.4em 0;
+    font-size: 15px;
+    color: var(--c-text);
+  }
+  .post-content .callout strong {
+    color: var(--c-rose);
   }
   .post-content hr {
     border: 0;
