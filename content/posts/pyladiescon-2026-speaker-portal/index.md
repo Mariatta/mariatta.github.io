@@ -111,8 +111,8 @@ something for them, whether there are five speakers or fifty.
 
 In this edition, speakers are invited directly, one by one, instead of through a wide open call for proposals. Even when
 we run a CFP, we still end up inviting speakers individually to submit their proposals. It is one of those things
-conference organizers know in their heads: the most effective way to get speakers to your event is to actually invite
-them.
+conference organizers know in their heads: _the most effective way to get speakers to your event is to actually invite
+them._
 
 **So we need to optimize the process of inviting speakers and reaching out to them.**
 
