@@ -2,7 +2,7 @@
 title: "The PyLadiesCon Speaker Portal: Built for the Conference, Owned by the Community"
 subtitle: "No spreadsheet, no Drive folder, no waiting for the features organizers asked for"
 slug: "pyladiescon-2026-speaker-portal"
-date: 2026-12-02T09:00:00-08:00
+date: 2026-12-02T20:00:00-08:00
 draft: false
 description:
   "PyLadiesCon 2026 is this weekend, and its whole program ran through a speaker portal the community owns, instead of a
@@ -278,7 +278,7 @@ presenter should see their own name in the address, not a number that hints at t
 
 So sessions and presenters carry a slug, unique per edition, derived once from the title or name and never rotated when
 the title changes, so an edit never silently breaks a link. Organizers can correct a slug, and the form says what that
-breaks. Non-Latin names are transliterated rather than dropped, so 李华 is `/presenters/li-hua/` and nobody gets a
+breaks. Non-Latin names are transliterated rather than dropped, so 李华 gets the slug `li-hua` and nobody gets a
 numbered placeholder for having a name outside the Latin alphabet. Numbers stay in the addresses nobody shares: the
 button actions, the organizer-only pages, the invitation tokens.
 
@@ -375,7 +375,7 @@ and pasted again for next year, and the year after that. **Why are we not holdin
 standard we hold our code?**
 
 So I am taking what I learned building this portal and working on making it repeatable and reusable for other events
-too. Here is a hint: the next event on my list is the Maintainers Summit at PyCon US. I have some special news to share
+too. Here is a hint: the next event on my list is the Maintainer Summit at PyCon US. I have some special news to share
 about that next week. Stay tuned. 👀
 
 ## Thank you
