@@ -168,6 +168,9 @@ This is deliberate; don't undo it while "modernizing" something:
 
 ## Gotchas
 
+- Toha's math feature is disabled in `config.yaml` (`params.features.math.enable: false`). No post uses math, and
+  KaTeX's single-`$` auto-render turned any paragraph with two dollar amounts into inline math, collapsing the text
+  between them. Keep it off, or re-enable without the single-`$` delimiter.
 - The `categories` taxonomy is deliberately removed from `config.yaml`. Re-adding it makes Hugo generate an empty
   `/categories/` page, which hits a bug in Toha v4.13.0 (its `categories/list.html` calls a pagination partial the theme
   doesn't ship) and breaks the build.

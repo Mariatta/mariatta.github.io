@@ -191,9 +191,12 @@ params:
           # For config options, see: https://mermaid-js.github.io/mermaid/#/Setup?id=configuration
           # theme: dark
 
-    # Enable this to create mathematic expressions using `$$` blocks
+    # Disabled: no post uses math, and KaTeX's single-`$` auto-render turned any
+    # paragraph with two dollar amounts ("$1,200 USD, which is roughly $300")
+    # into inline math, collapsing the text between them. Re-enable only with
+    # the single-`$` delimiter removed.
     math:
-      enable: true
+      enable: false
       services:
         # https://katex.org/docs/autorender.html#api for more configurations
         katex:
