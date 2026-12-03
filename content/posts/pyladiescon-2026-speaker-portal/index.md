@@ -49,8 +49,7 @@ running PyLadiesCon without spreadsheets?
 ## The form optimizes for the wrong person
 
 Here is the thing about a Google Form: it is a very good tool. It makes data entry painless for the dozens of speakers
-who have to fill it in. That is exactly its problem. It optimizes the one part of the process that did not need
-optimizing.
+who have to fill it in. That is its problem. It optimizes the one part of the process that did not need optimizing.
 
 A speaker fills in the form _once_. It does not matter much which form you put in front of them: a Google Form, a
 Typeform, a page in a portal. They type their bio, attach a photo, hit submit, and they are done with it for the year.
@@ -103,17 +102,17 @@ Every one of those steps is small. Together, across dozens of speakers, they are
 
 ## What the speaker portal does instead
 
-The portal is the system of record now. And because it knows what a speaker is, it can do the repetitive work itself, in
-a way that scales. When the schedule is confirmed, each affected speaker gets one email about their own slot. When the
-team shares a file, the speaker hears about it in their next daily digest. Each person gets their own notification, only
-when there is something for them, whether there are five speakers or fifty.
+The portal is the system of record now. And because it knows what a speaker is, it can do the repetitive work itself.
+When the schedule is confirmed, each affected speaker gets one email about their own slot. When the team shares a file,
+the speaker hears about it in their next daily digest. Each person gets their own notification, only when there is
+something for them, whether there are five speakers or fifty.
 
 ### Speaker outreach
 
-In this edition, speakers are invited directly, one by one, instead of through a wide open call for proposals. To be
-honest, even when we run a CFP, we still end up inviting speakers individually to submit their proposals. It is one of
-those things conference organizers know in their heads: the most effective way to get speakers to your event is to
-actually invite them.
+In this edition, speakers are invited directly, one by one, instead of through a wide open call for proposals. Even when
+we run a CFP, we still end up inviting speakers individually to submit their proposals. It is one of those things
+conference organizers know in their heads: the most effective way to get speakers to your event is to actually invite
+them.
 
 **So we need to optimize the process of inviting speakers and reaching out to them.**
 
@@ -152,10 +151,10 @@ PyLadies chapter highlight videos, and this year the panel discussions too
 ([here is why panels are pre-recorded](https://conference.pyladies.com/2026-panels-prerecorded/)).
 
 Before, speakers uploaded those videos to Google Drive. But Google Drive is not a video player, and we have one more
-constraint: every video has to fit within a time limit. To be honest, in the past we have had to speed up a speaker's
-video to 1.2x because what they sent was too long. There was no way to know until one of us downloaded the videos one by
-one, checked how long each was, and wrote to the speaker about it, often long after they had uploaded it, when there was
-no time left to record it again.
+constraint: every video has to fit within a time limit. In the past, we have even had to speed up a speaker's video to
+1.2x because what they sent was too long. There was no way to know until one of us downloaded the videos one by one,
+checked how long each was, and wrote to the speaker about it, often long after they had uploaded it, when there was no
+time left to record it again.
 
 And the video pipeline itself lived in a spreadsheet: one row per talk, and one column for every step a recording went
 through. That is 26 columns, and every one of them a step someone had to remember to update by hand.
@@ -166,8 +165,7 @@ Here is an example of what that spreadsheet looks like. I have fictionalized the
 
 "Oh, this is too small, I can't read anything on it!"
 
-Yes. That is exactly the problem. **You cannot attach a video or a photo to a spreadsheet**, and past a certain number
-of columns, you cannot even read it.
+Yes. That is the problem. **Past a certain number of columns, a spreadsheet stops being something anyone can read.**
 
 Now, the speaker uploads the video to their own session, and the portal does the first round of post-processing on its
 own the moment the upload finishes. It checks the length against the limit within seconds, and it starts a transcript
@@ -332,9 +330,9 @@ an open source community like ours, we do it ourselves. It helps that the commun
 website, so a fix can go wherever it fits best. Mark as accepted was a change in the portal. The sprint card was a
 change only on the website, because the portal's API already had everything the site needed.
 
-Requests like these are too specific to one conference to ever make it onto a vendor's roadmap. That is exactly why they
-matter. They came from the people running this conference, about how this conference works, and when the community owns
-the code, that is reason enough to build them.
+Requests like these are too specific to one conference to ever make it onto a vendor's roadmap. That is why they matter.
+They came from the people running this conference, about how this conference works, and when the community owns the
+code, that is reason enough to build them.
 
 ## Spreadsheets and forms are not how you run a conference
 
@@ -345,10 +343,9 @@ shared folder is a way to hold a file. None of them know what a speaker is: what
 still owes them, or that their video has been sitting there for a week with no transcript. Someone has to remember all
 of that, and that someone is always an organizer.
 
-That works for a small event with a handful of speakers. It does not scale. Running a conference is not simple work:
-dozens of speakers, each with their own session, files, deadlines and timezone, and a small team of volunteers keeping
-all of it moving at once. Every speaker you add means more rows to copy, more emails to write and more things to
-remember, and the spreadsheet does none of it for you.
+Running a conference is not simple work: dozens of speakers, each with their own session, files, deadlines and timezone,
+and a small team of volunteers keeping all of it moving at once. A spreadsheet can hold the information. It cannot do
+any of the work.
 
 PyLadiesCon ran that way for years, and it worked only because volunteers absorbed the cost. They gave their time to
 copying rows, downloading files one by one and writing the same email again, instead of giving their skills: designing,
@@ -386,7 +383,8 @@ about that next week. Stay tuned. 👀
 Thank you to the PyLadiesCon 2026 organizing team: Georgi Ker, María José Molina, Abigail Mesrenyame Dogbe, Naa
 Ashiorkor Nortey, Vicky Twomey-Lee, Denny Perez and Cristián Maureira-Fredes. Thank you for using the speaker portal for
 real, with real speakers and real deadlines, and for telling me every time something was missing or confusing. Every one
-of the features in the "owned by the community" section above started as one of your messages.
+of the features in the "Built for this conference, owned by the community" section above started as one of your
+messages.
 
 And thank you to the speakers, for bearing with us. I know the portal is a brand new tool, and I know you are used to
 filling in a single Google Form for other events. Accepting an invitation, signing in and uploading a video is a little
