@@ -192,7 +192,8 @@ params:
           # theme: dark
 
     # Disabled: no post uses math, and KaTeX's single-`$` auto-render turned any
-    # paragraph with two dollar amounts ("$1,200 USD, which is roughly $300")
+    # paragraph with two dollar amounts ("I receive $25 in credit once you have
+    # spent and paid your first $25")
     # into inline math, collapsing the text between them. Re-enable only with
     # the single-`$` delimiter removed.
     math:
