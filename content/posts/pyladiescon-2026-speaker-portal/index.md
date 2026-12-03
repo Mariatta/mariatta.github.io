@@ -165,7 +165,7 @@ Here is an example of what that spreadsheet looks like. I have fictionalized the
 
 "Oh, this is too small, I can't read anything on it!"
 
-Yes. That is the problem. **Past a certain number of columns, a spreadsheet stops being something anyone can read.**
+Yes. That is the problem.
 
 Now, the speaker uploads the video to their own session, and the portal does the first round of post-processing on its
 own the moment the upload finishes. It checks the length against the limit within seconds, and it starts a transcript
@@ -354,9 +354,10 @@ programming, mentoring speakers, building the community. This year, the portal c
 The portal is open source at [github.com/pyladies/pyladiescon-portal](https://github.com/pyladies/pyladiescon-portal).
 It is a Django app, on Python 3.14, and it runs on the PSF's Cabotage infrastructure.
 
-So where do all those videos, photos and transcripts live, if not in Google Drive or Dropbox? In a DigitalOcean Space: a
-private bucket that only the portal can read and write. Speakers upload straight into it, and every preview or download
-is a short-lived link the portal signs for that one person. It costs me $5.60 a month.
+So where do all those videos, photos and transcripts live, if not in Google Drive or Dropbox? In DigitalOcean Spaces.
+Recordings, transcripts and final cuts go into a private bucket that only the portal can read and write: speakers upload
+straight into it, and every preview or download is a short-lived link the portal signs for that one person. Things meant
+to be public, like presenter headshots, are served publicly. It costs me $5.60 a month.
 
 <div class="callout"><strong>Disclosure:</strong> if you sign up for DigitalOcean with <a href="https://m.do.co/c/68b3b7813ea8">my referral link</a>, I receive $25 in credit once you have spent and paid your first $25.</div>
 
