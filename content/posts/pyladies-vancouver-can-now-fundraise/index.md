@@ -4,8 +4,9 @@ slug: "pyladies-vancouver-can-now-fundraise"
 date: 2026-12-10T09:00:00-08:00
 draft: false
 description:
-  'It took me a year to set up PyLadies Vancouver as a PSF fiscal sponsoree. It shouldn''t be this hard. "We have no way
-  to accept money" shouldn''t be a problem at all: people should be able to donate to their communities easily.'
+  'It took me more than a year to set up PyLadies Vancouver as a PSF fiscal sponsoree. It shouldn''t be this hard. "We
+  have no way to accept money" shouldn''t be a problem at all: people should be able to donate to their communities
+  easily.'
 images:
   - /posts/pyladies-vancouver-can-now-fundraise/pyladies-vancouver-donate-hero-cover.jpg
 hero: /posts/pyladies-vancouver-can-now-fundraise/pyladies-vancouver-donate-hero-cover.jpg
@@ -88,7 +89,7 @@ This needs real financial infrastructure. And I was sure we weren't the first co
 
 After talking to people in the open source community, I was pointed to Open Collective. A page under our own group's
 name, where anyone could see who donated, what we spent it on, and who got reimbursed. Real financial infrastructure,
-free, built for exactly this. I had it set up within a few hours, in a few clicks.
+free to set up, built for exactly this. I had it set up within a few hours, in a few clicks.
 
 Then we were told we couldn't use it, so I closed it down. I'll come back to why.
 
@@ -116,8 +117,8 @@ would we spend it on?
 I answered, and I'll share what I wrote further down.
 
 When they asked, I was taken aback a little bit. It felt strange to have to justify to our own parent organization why a
-local meetup needs money, when the kit itself tells us to go out and raise some. I guess I expected the parent org knows
-that communities aren't free to run. I had
+local meetup needs money, when the kit itself tells us to go out and raise some. I guess I expected the parent org to
+know that communities aren't free to run. I had
 [posted about exactly that](https://fosstodon.org/@mariatta/114038819174185291) two months earlier.
 
 But then I tried to be kinder, and to see it from their point of view. Perhaps what they really meant was: _"yes, you
@@ -130,7 +131,7 @@ impression that there were no guidelines to send. So are they just making up gui
 Compare that to the PSF's own [grants program](https://www.python.org/psf/grants/). That page spells it out: which
 events are eligible, how much you can ask for, what won't be funded (personal travel, hackathons, swag and prizes), what
 your application needs, when you'll hear back, and what you report afterward. Nobody has to email and ask what the rules
-are. The PSF knows how to write this kind of guidance. It just hasn't written one for PyLadies chapters raising their
+are. The PSF knows how to write this kind of guidance. It just hasn't written any for PyLadies chapters raising their
 own money. But I digress.
 
 Back to the money itself. Swag aside, PyLadies Vancouver still had nowhere to receive a donation. The real question was
@@ -241,9 +242,9 @@ Right now, money to PyLadies Vancouver can come in two different ways:
 One: through the PSF's [own donation page](https://psfmember.org/civicrm/contribute/transact/?reset=1&id=60), a CiviCRM
 form on psfmember.org.
 
-The rest comes through our RSVP and ticketing platform, [Luma](https://vancouver.pyladies.com/events/). Starting with
-our August meetup, I began experimenting with pay-what-you-want RSVPs, instead of completely free events. Any proceeds
-from Luma are processed by Stripe. Both are supposed to accumulate into one bucket: the PyLadies Vancouver fund.
+The other: through our RSVP and ticketing platform, [Luma](https://vancouver.pyladies.com/events/). Starting with our
+August meetup, I began experimenting with pay-what-you-want RSVPs, instead of completely free events. Any proceeds from
+Luma are processed by Stripe. Both are supposed to accumulate into one bucket: the PyLadies Vancouver fund.
 
 Except the PSF's financial system, Stripe, and Luma don't talk to each other.
 
@@ -287,8 +288,8 @@ That is too much resting on blind trust, and I don't see it as a privilege. You 
 ## Asking about our own money
 
 There's another part of this story. For our August meetup, I turned on pay-what-you-want RSVPs on Luma. A couple of days
-before the event, we had already raised $35. So I asked the PSF a simple question: can we use what we've raised so far
-to buy light snacks for the meetup, and if so, what's the process?
+before the event, we had already raised $35 CAD (about $25 USD). So I asked the PSF a simple question: can we use what
+we've raised so far to buy light snacks for the meetup, and if so, what's the process?
 
 The reply began with _"I couldn't see that from our side."_ A member of the PSF's accounting staff had to go into Luma
 themselves, do the accounting, and email me back: after the Stripe fees and the PSF's 10% fee, we had $18 USD.
@@ -331,10 +332,11 @@ in a position to second-guess it.
 
 Except that Open Collective doesn't have to hold the money. It can be used as infrastructure only: connected to an
 organization's own bank account, so the funds are deposited with the PSF and stay with the PSF, while Open Collective
-provides the ledger, the expense workflow, and the public page on top. The money never leaves. Well, it isn't entirely
-free. An organization pays Open Collective a [monthly subscription](https://opencollective.com/organizations/pricing),
-from $0 to $320 depending on its size, and either lets donors add an optional tip or pays a 5% fee on incoming funds.
-Maybe that fee is what the PSF is concerned about. I don't actually know.
+provides the ledger, the expense workflow, and the public page on top. The money never leaves. Using it this way isn't
+free, though. An organization pays Open Collective a
+[monthly subscription](https://opencollective.com/organizations/pricing), from $0 to $320 depending on its size, and
+either lets donors add an optional tip or pays a 5% fee on incoming funds. Maybe that fee is what the PSF is concerned
+about. I don't actually know.
 
 The answer was still no. In the end, the PSF was very firm: we cannot use Open Collective. I tried to understand why,
 and I still don't fully. But I'm sure the PSF knows more about this than I do, so I dropped it.
@@ -368,7 +370,7 @@ reply as the wishlist above, I explained why I chose it:
 > - _By having it in open collective instead of traditional bank account, it will enable us to easily pass the fund to
 >   other organizers should anyone steps down. The funds will still belong to our local chapter_
 
-Reading it back, I can see what I led with: **we don't want to deal with bookkeeping, we don't want private
+Reading it back, I can see what stands out: **we don't want to deal with bookkeeping, we don't want private
 spreadsheets**. The part I cared about most, _"in an open and transparent way"_, is half a sentence in the third bullet.
 "Spreadsheet" was my own shorthand for everything I had worked through.
 
@@ -483,8 +485,8 @@ nobody in the PSF. I don't have any real power, and I can only ask.
 ## So, where is the money for PyLadies Vancouver now?
 
 In the PyLadies Vancouver fund, held by the Python Software Foundation. It arrives down two separate roads, recorded in
-systems I don't control, sent to me in an email, and then into a spreadsheet I keep so that I can answer this question
-at all.
+systems I don't control, sent to me in an email, and then copied into a spreadsheet I keep so that I can answer this
+question at all.
 
 At this point, the one thing I can tell you with confidence is that the PSF holds our money. Beyond that, you have to
 trust me, and trust the PSF. I know that's a lot to ask.
