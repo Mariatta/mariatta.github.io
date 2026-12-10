@@ -251,8 +251,8 @@ Except the PSF's financial system, Stripe, and Luma don't talk to each other.
 So even on the PSF's end, somebody is copying our donation records out of one system and emailing them onward. As far as
 I can tell it isn't automated for them either, though they may have a script I don't know about.
 
-I was promised regular updates about our chapter's finances. As of December 2026, I haven't received one. Maybe it is a
-once-a-year thing. The cadence was never explained, and I still don't know what it is. I don't think anyone is
+I was promised regular updates about our chapter's finances. As of December 2026, I haven't received one. The cadence
+was never explained, and I still don't know what it is. Maybe it is a once-a-year thing. I don't think anyone is
 withholding anything. As far as I can tell, "sending me an update" means a person putting the numbers together, and that
 person has forty other things to do.
 
@@ -376,8 +376,8 @@ Reading it back, I can see what stands out: **we don't want to deal with bookkee
 spreadsheets**. The part I cared about most, _"in an open and transparent way"_, is half a sentence in the third bullet.
 "Spreadsheet" was my own shorthand for everything I had worked through.
 
-To the accounting team, I can see how it read as a complaint about my own convenience. And from an accounting seat, it's
-almost a strange thing to say, because accounting _does_ live on spreadsheets. That's the tool. Of course there's a
+I can see how, to the accounting team, it read as a complaint about my own convenience. And from an accounting seat,
+it's almost a strange thing to say, because accounting _does_ live on spreadsheets. That's the tool. Of course there's a
 spreadsheet. They see things differently from me, and I never made clear what I actually needed, or the inefficiency I
 was trying to avoid.
 
@@ -470,15 +470,14 @@ from the organizations you support? Why not? And if all of this is expected, how
 
 And who do I talk to about all of these problems and my ideas on how to make things better?
 
-The PSF board? PSF accounting? I did ask accounting. They told me they can't change their workflow for one community:
-every other PSF fiscal sponsoree follows the existing workflow, and they can't make exceptions. All fair. The PSF
-infrastructure team? They already keep PyPI, python.org and PyCon US running. So who do I take my ideas about fiscal
-sponsorship infrastructure to?
+The PSF board? PSF accounting? I did ask accounting. They seem happy with their spreadsheets. The PSF infrastructure
+team? They already keep PyPI, python.org and PyCon US running. So who do I take my ideas about fiscal sponsorship
+infrastructure to?
 
 I guess that is what a personal blog is for.
 
-I know I may sound like I complain a lot in this post. I wanted to share all of this because I want to be transparent
-about the process. And I have a vision of what I'd like to see. At the same time, I feel discouraged, because I don't
+I know I may sound like I complain a lot in this post. I'm sharing all of this because I want to be transparent about
+the process, and because I have a vision of what I'd like to see. At the same time, I feel discouraged, because I don't
 think bringing it up will lead anywhere. So at least I have described the problem here.
 
 I hope someone with the power to change this will read it and do something. Because despite what you might think, I am a
