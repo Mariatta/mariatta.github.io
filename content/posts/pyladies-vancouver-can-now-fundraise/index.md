@@ -270,6 +270,9 @@ It didn't stop there. Even at our August event, donation receipts from PyLadies 
 Setting up a new fiscal sponsoree isn't one button. From what I can see, it involves a lot of clicking, copying, pasting
 and adjusting values, and one of those copies got missed.
 
+I wrote to the PSF about it that same day, and I didn't receive an acknowledgement. As of December 2026, I don't know
+whether it has been fixed. I don't have access to the system, so I'll have to wait for the next donation to find out.
+
 So how do I know no other step was missed? I don't. I have to trust whoever is handling it.
 
 And I do. I work closely with the PSF folks through my role in the Python community. My community members don't have
@@ -470,8 +473,8 @@ from the organizations you support? Why not? And if all of this is expected, how
 
 And who do I talk to about all of these problems and my ideas on how to make things better?
 
-The PSF board? PSF accounting? I did ask accounting. They seem happy with their spreadsheets. The PSF infrastructure
-team? So who do I take my ideas about fiscal sponsorship infrastructure to?
+The PSF board? PSF accounting? The PSF infrastructure team? Who do I take my ideas about fiscal sponsorship
+infrastructure to?
 
 I guess that is what a personal blog is for.
 
