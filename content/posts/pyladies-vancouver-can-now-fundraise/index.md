@@ -93,9 +93,10 @@ free to set up, built for exactly this. I had it set up within a few hours, in a
 
 Then we were told we couldn't use it, so I closed it down. I'll come back to why.
 
-The reason matters less to me than this: nothing told me beforehand. There are around 270 PyLadies chapters worldwide.
-Vancouver can't be the first one that needed to know where a chapter's money is allowed to live. So how would any
-chapter know? Right now, only by asking and waiting. **This needs to be written down.**
+The reason matters less to me than this: nothing told me beforehand. There are
+[more than 140 PyLadies chapters](https://pyladies.com/locations/) worldwide. Vancouver can't be the first one that
+needed to know where a chapter's money is allowed to live. So how would any chapter know? Right now, only by asking and
+waiting. **This needs to be written down.**
 
 At the time, though, the plan looked simple. Open Collective would hold the funds, and per the policies page, all I
 needed was permission to sell swag.
