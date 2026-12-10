@@ -471,8 +471,7 @@ from the organizations you support? Why not? And if all of this is expected, how
 And who do I talk to about all of these problems and my ideas on how to make things better?
 
 The PSF board? PSF accounting? I did ask accounting. They seem happy with their spreadsheets. The PSF infrastructure
-team? They already keep PyPI, python.org and PyCon US running. So who do I take my ideas about fiscal sponsorship
-infrastructure to?
+team? So who do I take my ideas about fiscal sponsorship infrastructure to?
 
 I guess that is what a personal blog is for.
 
