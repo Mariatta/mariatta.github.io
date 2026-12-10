@@ -126,7 +126,7 @@ can raise money, and here are the guidelines about what you may spend it on."_
 
 But if that was the point, why not just send us the guidelines? They are the parent organization. They should already
 know what a chapter can and cannot do with its money, right? Being asked what we wanted to do with the money gave me the
-impression that there were no guidelines to send. So are they just making up guidelines and rules as they go?
+impression that there were no guidelines to send. So are the rules being worked out as each chapter asks?
 
 Compare that to the PSF's own [grants program](https://www.python.org/psf/grants/). That page spells it out: which
 events are eligible, how much you can ask for, what won't be funded (personal travel, hackathons, swag and prizes), what
@@ -249,10 +249,12 @@ Luma are processed by Stripe. Both are supposed to accumulate into one bucket: t
 Except the PSF's financial system, Stripe, and Luma don't talk to each other.
 
 So even on the PSF's end, somebody is copying our donation records out of one system and emailing them onward. As far as
-I can tell it isn't automated for them either, though they may have a script I don't know about. I was promised regular
-updates about our chapter's finances and I haven't seen them yet. Not because anyone is withholding anything, but
-because, as far as I can tell, "sending me an update" means a person putting the numbers together, and that person has
-forty other things to do.
+I can tell it isn't automated for them either, though they may have a script I don't know about.
+
+I was promised regular updates about our chapter's finances. As of December 2026, I haven't received one. Maybe it is a
+once-a-year thing. The cadence was never explained, and I still don't know what it is. I don't think anyone is
+withholding anything. As far as I can tell, "sending me an update" means a person putting the numbers together, and that
+person has forty other things to do.
 
 Here is a small illustration of what can go wrong: our July donations were set up with the wrong chapter's details. The
 receipts our donors got said thank you for your donation to PyLadies Boston. And the notification and copy of each
@@ -374,10 +376,10 @@ Reading it back, I can see what stands out: **we don't want to deal with bookkee
 spreadsheets**. The part I cared about most, _"in an open and transparent way"_, is half a sentence in the third bullet.
 "Spreadsheet" was my own shorthand for everything I had worked through.
 
-To the accounting team, I think it sounded like a complaint about my own convenience, or like I was criticizing their
-favourite tool. And from an accounting seat, it's almost a strange thing to say, because accounting _does_ live on
-spreadsheets. That's the tool. Of course there's a spreadsheet. They see things differently from me, and I never made
-clear what I actually needed, or the inefficiency I was trying to avoid.
+To the accounting team, I can see how it read as a complaint about my own convenience. And from an accounting seat, it's
+almost a strange thing to say, because accounting _does_ live on spreadsheets. That's the tool. Of course there's a
+spreadsheet. They see things differently from me, and I never made clear what I actually needed, or the inefficiency I
+was trying to avoid.
 
 So let me clarify it here. I wasn't asking to be spared a chore. I was asking for something the current setup
 structurally cannot provide:
@@ -397,17 +399,17 @@ in. We can't expect that of volunteer meetup organizers, and we shouldn't.
 ## Who does the manual work
 
 I think the PSF's decision to rule out Open Collective was made from one point of view: the PSF's nonprofit status and
-its obligations. I understand that. I don't think anyone experienced it as a big decision. It was one sentence in a
-conversation. On our end, it was the difference between a community that can see its own books and one that can't. And I
-wonder whether anyone weighed what it costs the volunteers.
+its obligations. I understand that. It came as one sentence in a conversation. On our end, it was the difference between
+a community that can see its own books and one that can't. And I wonder whether anyone weighed what it costs the
+volunteers.
 
 I think that in their mind, when I said _"we don't want to deal with bookkeeping"_, they were thinking: _"Don't worry,
 Mariatta, we will do the bookkeeping."_ But I need bookkeeping for my community members too.
 
 The PSF's accounting staff are paid. Looking at a spreadsheet, copying a number and replying to my email is part of
 their job. For me, my co-organizers and every other community organizer in this position, it is unpaid, precious
-volunteer time. I don't think the PSF realizes what this back-and-forth means for us. Every spreadsheet and email on
-their side means we have to do the same spreadsheet dance all over again, for our community.
+volunteer time. I want the PSF to know what this back-and-forth means for us. Every spreadsheet and email on their side
+means we have to do the same spreadsheet dance all over again, for our community.
 
 ## It shouldn't be this hard
 
@@ -468,16 +470,16 @@ from the organizations you support? Why not? And if all of this is expected, how
 
 And who do I talk to about all of these problems and my ideas on how to make things better?
 
-The PSF board? PSF accounting? I did ask accounting. They seem happy with their spreadsheets, and they told me they
-can't change their workflow for one community: every other PSF fiscal sponsoree follows the existing workflow, and they
-can't make exceptions. All fair. The PSF infrastructure team? They already keep PyPI, python.org and PyCon US running.
-So who do I take my ideas about fiscal sponsorship infrastructure to?
+The PSF board? PSF accounting? I did ask accounting. They told me they can't change their workflow for one community:
+every other PSF fiscal sponsoree follows the existing workflow, and they can't make exceptions. All fair. The PSF
+infrastructure team? They already keep PyPI, python.org and PyCon US running. So who do I take my ideas about fiscal
+sponsorship infrastructure to?
 
 I guess that is what a personal blog is for.
 
-I know I may sound like I complain a lot in this post. That's because I have a vision of what I'd like to see. At the
-same time, I feel discouraged, because I don't think bringing it up will lead anywhere. So at least I have described the
-problem here.
+I know I may sound like I complain a lot in this post. I wanted to share all of this because I want to be transparent
+about the process. And I have a vision of what I'd like to see. At the same time, I feel discouraged, because I don't
+think bringing it up will lead anywhere. So at least I have described the problem here.
 
 I hope someone with the power to change this will read it and do something. Because despite what you might think, I am a
 nobody in the PSF. I don't have any real power, and I can only ask.
