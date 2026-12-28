@@ -70,7 +70,7 @@ at the local tech conference, and feeling instantly inspired at PyCon US 2015. S
 is to make them relatable to my audience. If only one person finds my talk inspiring and relatable, that is good enough.
 That is why I do it: to be the inspiration and the role model I yearned for.
 
-Now, ten years, about 45 talks and 44 ice cream selfies later, it has been quite a journey. I am in awe of the whole
+Now, ten years, about 50 talks and 45 ice cream selfies later, it has been quite a journey. I am in awe of the whole
 thing myself. It is strange, and yet it is something I enjoy and want to keep doing. I do feel a sense of accomplishment
 for getting better at public speaking. I am also proud that I didn't give up, that I kept going, and that I overcame my
 fears.
@@ -99,14 +99,14 @@ about the talks, the ice cream, and especially the people who showed up for both
 
 **The Selfies**
 
-- **44** ice cream selfies (and counting)
-- **7** of them in 2026 alone, the most I have ever taken in a single year
+- **45** ice cream selfies (and counting)
+- **8** of them in 2026 alone, the most I have ever taken in a single year
 - **Countless flavors**: gelato, soft serve, rolled ice cream, taiyaki, bingsu, lavender, ube, matcha, Thai coconut,
   Wowie Cowie, whiskey hazelnut, boba milk tea, rainbow roses...
 
 **The Talks**
 
-- **~45** talks, keynotes, tutorials, and panels delivered
+- **~50** talks, keynotes, tutorials, and panels delivered
 - **14 keynotes** (PyCon Canada 2017, North Bay Python 2018, DjangoCon US 2018, PyCon DE 2019, PyCon Poland 2020, PyCon
   APAC/Thailand 2021, PyCon Belarus 2021, PyCon Colombia 2022, Python Brasil 2022, PyCon APAC Yogyakarta 2024, PyOhio
   2024, PyTexas 2025, GWU OSCON 2026, SeaGL 2026). Somewhere along the way, keynotes became the default rather than the
@@ -121,7 +121,7 @@ about the talks, the ice cream, and especially the people who showed up for both
 **The Geography**
 
 - **5 continents**: North America, South America, Europe, Asia, Oceania
-- **11 countries** in person, plus all the ones I "visited" virtually during the pandemic
+- **10 countries** in person, plus all the ones I "visited" virtually during the pandemic
 - **25+ cities**: from Philadelphia to Yogyakarta, Florence to Manaus, Berlin to Pittsburgh, Long Beach to Aveiro
 - **1 conference in the Amazon** (Python Brasil 2022, Manaus)
 - **13,251 km**: the furthest I have traveled from home to give a talk, from Vancouver to Yogyakarta for PyCon
@@ -352,7 +352,7 @@ in their freezers. It is one of my favorite photos in the whole archive.
 
 ## The Tenth Year (2026) 🎂
 
-I thought GWU OSCON in April would be the last selfie of the tenth year. It turned out to be the third of seven.
+I thought GWU OSCON in April would be the last selfie of the tenth year. It turned out to be the third of eight.
 
 ### The Biggest Crowd: PyCon US 2026, Long Beach
 
@@ -367,6 +367,12 @@ That was the 41st ice cream selfie, ten years after the first one. I wrote more 
 
 ![Me in the front with a group of PyCon US 2026 attendees outside Long Beach Creamery, with the line for ice cream behind us](images/pyconus-2026-long-beach-creamery.jpg "Outside Long Beach Creamery, PyCon US 2026")
 
+### At Home: PyLadies Vancouver Meetup, July 2026
+
+In July, we ended our PyLadies Vancouver meetup with ice cream at Amato Gelato, with the speakers and the organizers.
+This one is not from a conference. It is from my own local community, at home in Vancouver. It was
+[the 42nd selfie](/posts/ice_cream_selfies/2026/pyladies_vancouver_2026/).
+
 ### First Time in Portugal: PyCon Portugal 2026, Aveiro
 
 **Two talks, two ice creams.**
@@ -375,7 +381,7 @@ In September I gave two talks at PyCon Portugal in Aveiro, at the end of two wee
 Lisbon and Porto. It was also our 20th wedding anniversary celebration, so it was extra special. Two talks meant two ice
 creams. The first was from Cascais Estoril Gelataria, and that selfie was a personal photo with my family. The second
 was lava cake à la mode, a made up dessert from ingredients I found at the supermarket next door to our Airbnb. It was
-my first time speaking in Portugal, and [the 42nd selfie](/posts/ice_cream_selfies/2026/pyconpt_2026/).
+my first time speaking in Portugal, and [the 43rd selfie](/posts/ice_cream_selfies/2026/pyconpt_2026/).
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
   <img src="images/pyconpt-2026-aveiro.jpg" alt="Me and my two kids posing in front of large colorful letters spelling AVEIRO" style="flex: 1.33; min-width: 0;">
@@ -388,7 +394,7 @@ _In Aveiro with my kids, the gelato from Cascais Estoril Gelataria, and the lava
 ### After Dinner: Python Core Sprint 2026, San Francisco
 
 On the third day of the core sprint in October, I went out for dinner with Russell Keith-Magee, Kattni, Zachary Ware,
-and Eric Snow. Then we went for ice cream, and took the 43rd selfie. I wrote about that day in
+and Eric Snow. Then we went for ice cream, and took the 44th selfie. I wrote about that day in
 [Python Core Sprint 2026: Day 3](/posts/python-core-sprint-2026-day-3/).
 
 ![Me with Russell Keith-Magee, Kattni, Zachary Ware, and Eric Snow in an ice cream shop, each of us holding a cup of ice cream](/posts/python-core-sprint-2026-day-3/images/ice-cream-selfie.jpg "After dinner at the Python Core Sprint 2026")
@@ -410,7 +416,7 @@ the selfie before the ice cream, but still in front of the shop, so it counts. I
 happy, to see people actually joining in and having fun.
 
 So thank you Dina, Salt, and SeaGL, for inviting me and for encouraging me to do an ice cream selfie flash mob.
-[The 44th selfie](/posts/ice_cream_selfies/2026/seagl_2026/).
+[The 45th selfie](/posts/ice_cream_selfies/2026/seagl_2026/).
 
 ![A group of SeaGL 2026 attendees in front of Sweet Alchemy Ice Creamery, with me in the front making a peace sign](/images/posts/seagl_2026.jpg "The ice cream selfie flash mob at SeaGL 2026")
 
@@ -478,7 +484,7 @@ And to Ned, for asking the question that made me think about all of this in the 
 
 ## Year Eleven and Beyond 🍦
 
-The tenth year ended with 44 selfies.
+The tenth year ended with 45 selfies.
 
 Will there be another ten years? I don't know. I'm not the kind of person who plans that far ahead. I do know that I
 plan to continue.
