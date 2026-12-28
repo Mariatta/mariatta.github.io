@@ -20,7 +20,7 @@ tags:
 ## How It Started, How It's Going
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/first-selfie-2016.jpg" alt="Me, alone in a gelato shop in 2016, holding up a cup of three-flavor gelato" style="flex: 1.34; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/first-selfie-2016.jpg" alt="Me, alone in a gelato shop in 2016, holding up a cup of three-flavor gelato" style="flex: 1.34; min-width: 0;">
   <img src="/images/posts/pyconus_2026.jpg" alt="Me in 2026, holding an ice cream cone in front of a large crowd of PyCon US attendees filling a sidewalk" style="flex: 1.33; min-width: 0;">
 </div>
 
@@ -181,9 +181,9 @@ the tradition.
 It would not be the last.
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/kids-2021.jpg" alt="Me and my two kids on a lawn in 2021, each of us holding an ice cream cone" style="flex: 1.78; min-width: 0;">
-  <img src="images/kids-2022.jpg" alt="Me standing between my two kids in 2022, all three of us eating ice cream cones" style="flex: 0.75; min-width: 0;">
-  <img src="images/kids-2022-cows-whistler.jpg" alt="Me and one of my kids holding ice cream cones covered in sprinkles at Cows Ice Cream in Whistler" style="flex: 0.75; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/kids-2021.jpg" alt="Me and my two kids on a lawn in 2021, each of us holding an ice cream cone" style="flex: 1.78; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/kids-2022.jpg" alt="Me standing between my two kids in 2022, all three of us eating ice cream cones" style="flex: 0.75; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/kids-2022-cows-whistler.jpg" alt="Me and one of my kids holding ice cream cones covered in sprinkles at Cows Ice Cream in Whistler" style="flex: 0.75; min-width: 0;">
 </div>
 
 _More ice cream selfies with my kids, in 2021 and 2022. The last one is at Cows Ice Cream in Whistler._
@@ -196,7 +196,8 @@ At PyCascades 2020 in Portland, the three of us gave a talk together: "9 Years o
 shared the ice cream selfie with other speakers.
 
 ![Me, Elaine Wong, and Lorena Mesa smiling and holding ice cream cones at Fifty Licks](images/pycascades-2020.jpg "With Elaine Wong and Lorena Mesa at Fifty Licks, PyCascades 2020")
-[The selfie is here](/posts/ice_cream_selfies/2020/pycascades_2020/).
+
+[The selfie post is here](/posts/ice_cream_selfies/2020/pycascades_2020/).
 
 ### 🎉 The First Flash Mob: PyCon US 2025, Pittsburgh
 
@@ -213,9 +214,9 @@ That solo cup of gelato in Philadelphia had become a community ritual. (DjangoCo
 its own flash mob at Amorino. Apparently this is just what we do now.)
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/djangoconus-2025-amorino-group.jpg" alt="Me in the front with a group of DjangoCon US 2025 attendees inside Amorino in Chicago, some holding gelato" style="flex: 1.81; min-width: 0;">
-  <img src="images/djangoconus-2025-amorino-kati.jpg" alt="Me and Kati Michel inside Amorino, each holding gelato" style="flex: 0.75; min-width: 0;">
-  <img src="images/djangoconus-2025-amorino-rose.jpg" alt="A hand holding a gelato cone shaped like a rose" style="flex: 0.46; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/djangoconus-2025-amorino-group.jpg" alt="Me in the front with a group of DjangoCon US 2025 attendees inside Amorino in Chicago, some holding gelato" style="flex: 1.81; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/djangoconus-2025-amorino-kati.jpg" alt="Me and Kati Michel inside Amorino, each holding gelato" style="flex: 0.75; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/djangoconus-2025-amorino-rose.jpg" alt="A hand holding a gelato cone shaped like a rose" style="flex: 0.46; min-width: 0;">
 </div>
 
 ### 📦 First Delivered Ice Cream: GWU OSCON 2026, Washington D.C.
@@ -252,16 +253,16 @@ would help, and I said: _ice cream_. We found What's the Scoop. That talk taught
 stage.
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/pyconus-2017-jeff-reid.jpg" alt="Me and Jeff Reid smiling in the conference hall at PyCon US 2017" style="flex: 1.33; min-width: 0;">
-  <img src="images/pyconus-2017-whats-the-scoop.jpg" alt="Me holding a waffle cone inside What's the Scoop in Portland" style="flex: 0.75; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/pyconus-2017-jeff-reid.jpg" alt="Me and Jeff Reid smiling in the conference hall at PyCon US 2017" style="flex: 1.33; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/pyconus-2017-whats-the-scoop.jpg" alt="Me holding a waffle cone inside What's the Scoop in Portland" style="flex: 0.75; min-width: 0;">
 </div>
 
 ### The Power Year: 2019
 
 2019 might be my busiest year on record. At PyCon US in Cleveland alone, I gave a talk, ran a tutorial, co-organized the
-very first Mentored Sprints (with Nina Zakharenko and Tania Allard), _and_ co-chaired the conference. In the same year,
-I keynoted PyCon DE in Berlin, flew to San Francisco for both PyBay and GitHub Universe, and gave an ignite talk at
-Zapier in Minneapolis.
+very first Mentored Sprints (with Nina Zakharenko and Tania Allard), _and_ co-chaired the Python Language Summit. In the
+same year, I keynoted PyCon DE in Berlin, flew to San Francisco for both PyBay and GitHub Universe, and gave an ignite
+talk at Zapier in Minneapolis.
 
 Five ice cream selfies that year. I think I earned them.
 
@@ -309,8 +310,8 @@ parts of the documentary were recorded at Rocky Point Park in Port Moody. In bet
 Rocky Point Ice Cream, right there in the park.
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/python-documentary-2025-rocky-point.jpg" alt="Me holding up a purple ice cream cone in Rocky Point Park, with evergreen trees behind me" style="flex: 1.33; min-width: 0;">
-  <img src="images/python-documentary-2025-cone.jpg" alt="A hand holding a waffle cone with a scoop of purple ice cream, on a path in Rocky Point Park" style="flex: 0.75; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/python-documentary-2025-rocky-point.jpg" alt="Me holding up a purple ice cream cone in Rocky Point Park, with evergreen trees behind me" style="flex: 1.33; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/python-documentary-2025-cone.jpg" alt="A hand holding a waffle cone with a scoop of purple ice cream, on a path in Rocky Point Park" style="flex: 0.75; min-width: 0;">
 </div>
 
 ### No More Spreadsheets
@@ -373,6 +374,8 @@ In July, we ended our PyLadies Vancouver meetup with ice cream at Amato Gelato, 
 This one is not from a conference. It is from my own local community, at home in Vancouver. It was
 [the 42nd selfie](/posts/ice_cream_selfies/2026/pyladies_vancouver_2026/).
 
+![Six of us on the sidewalk outside Amato Gelato in Vancouver, smiling and holding ice cream cones and cups](/images/posts/pyladies_vancouver_2026.jpg "Amato Gelato after the PyLadies Vancouver July 2026 meetup")
+
 ### First Time in Portugal: PyCon Portugal 2026, Aveiro
 
 **Two talks, two ice creams.**
@@ -384,8 +387,8 @@ was lava cake à la mode, a made up dessert from ingredients I found at the supe
 my first time speaking in Portugal, and [the 43rd selfie](/posts/ice_cream_selfies/2026/pyconpt_2026/).
 
 <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
-  <img src="images/pyconpt-2026-aveiro.jpg" alt="Me and my two kids posing in front of large colorful letters spelling AVEIRO" style="flex: 1.33; min-width: 0;">
-  <img src="images/pyconpt-2026-cascais-gelato.jpg" alt="Three hands holding gelato cones together over a cobblestone street" style="flex: 0.77; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/pyconpt-2026-aveiro.jpg" alt="Me and my two kids posing in front of large colorful letters spelling AVEIRO" style="flex: 1.33; min-width: 0;">
+  <img src="/posts/10-years-of-talks-and-ice-cream/images/pyconpt-2026-cascais-gelato.jpg" alt="Three hands holding gelato cones together over a cobblestone street" style="flex: 0.77; min-width: 0;">
   <img src="/images/posts/pyconpt_2026.jpg" alt="Me holding a plate of chocolate lava cake topped with ice cream" style="flex: 0.75; min-width: 0;">
 </div>
 
